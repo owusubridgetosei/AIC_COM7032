@@ -1,0 +1,1317 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://example.org/english-grammar-tutor/"
+     xml:base="https://example.org/english-grammar-tutor/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:english-grammar-tutor="https://example.org/english-grammar-tutor#">
+    <owl:Ontology rdf:about="https://example.org/english-grammar-tutor"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#TestTopic -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#TestTopic">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://example.org/english-grammar-tutor#AssessmentResults"/>
+                    <rdf:Description rdf:about="https://example.org/english-grammar-tutor#Exercise"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasAssessmentResults -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasAssessmentResults">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#AssessmentResults"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasDifficulty -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasDifficulty">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#TeachingLevel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasExample -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasExample">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#GrammarRule"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#GrammarExample"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasExercise -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasExercise">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasLearningHistory -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasLearningHistory">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#LearningPath"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasPrerequisite -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasPrerequisite">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasProgress -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasProgress">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#LearningPath"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasResource -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasResource">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#LearningResource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasRule -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasRule">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#GrammarRule"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasStrength -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasStrength">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasSubtopic -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasSubtopic">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#hasknowledgeLevel -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#hasknowledgeLevel">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#KnowledgeLevel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#strugglesWith -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#strugglesWith">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#usesTeachingStrategy -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/english-grammar-tutor#usesTeachingStrategy">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+        <rdfs:range rdf:resource="https://example.org/english-grammar-tutor#TeachingStrategy"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#age -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#age">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#completionDate -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#completionDate">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#AssessmentResults"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#correctAnswer -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#correctAnswer">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#difficultyLevel -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#difficultyLevel">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#email -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#email">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#exerciseID -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#exerciseID">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#feedbackText -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#feedbackText">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#AssessmentResults"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#isCorrect -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#isCorrect">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#AssessmentResults"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#maximumScore -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#maximumScore">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#proficiencyLevel -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#proficiencyLevel">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#progress -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#progress">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#questionText -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#questionText">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#score -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#score">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#AssessmentResults"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#studentAnswer -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#studentAnswer">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#AssessmentResults"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#studentID -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#studentID">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#studentName -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/english-grammar-tutor#studentName">
+        <rdfs:domain rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Adjective -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Adjective">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#PartOfSpeech"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Adverb -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Adverb">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Pronoun"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#AgreementRule -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#AgreementRule">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#GrammarRule"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Apostrophe -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Apostrophe">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Punctuation"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Articles -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Articles">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#AssessmentResults -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#AssessmentResults">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#StudentEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Bracket -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Bracket">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Punctuation"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Comma -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Comma">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#FullStop"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#ComplexSentence -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#ComplexSentence">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#SentenceStructure"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#CompoundSentence -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#CompoundSentence">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#SentenceStructure"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Conjunction -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Conjunction">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#PartOfSpeech"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#CorrectExample -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#CorrectExample">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#GrammarExample"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#DefiniteArticle -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#DefiniteArticle">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Articles"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#DomainEntity -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#DomainEntity">
+        <rdfs:comment>Represent English grammar knowledge, including topics, rules, examples, exercises and learning resources.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Exercise">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#DomainEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Feedback -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Feedback">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#PedagogicalEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#FillnTheBlank -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#FillnTheBlank">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#FullStop -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#FullStop">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Punctuation"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#FutureTense -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#FutureTense">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Tense"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#GrammarExample -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#GrammarExample">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#DomainEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#GrammarRule -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#GrammarRule">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#DomainEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#GrammarTopic -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#GrammarTopic">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#DomainEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#IncorrectExample -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#IncorrectExample">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#GrammarExample"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#IndefiniteArticle -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#IndefiniteArticle">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Articles"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#KnowledgeLevel -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#KnowledgeLevel">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#StudentEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#LearningPath -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#LearningPath">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#PedagogicalEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#LearningResource -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#LearningResource">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#DomainEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#MultipleChoice -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#MultipleChoice">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Noun -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Noun">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#PartOfSpeech"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PartOfSpeech -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#PartOfSpeech">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PastTense -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#PastTense">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Tense"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PedagogicalEntity -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#PedagogicalEntity">
+        <rdfs:comment>Represents teaching strategies, personalised feedback,and adaptive learning pathways that support student learning.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PluralAgreement -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#PluralAgreement">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#SubbjectVerbAgreement"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PraticalMaterial -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#PraticalMaterial">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#LearningResource"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Preposition -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Preposition">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#PartOfSpeech"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PresentTense -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#PresentTense">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Tense"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Pronoun -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Pronoun">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#PartOfSpeech"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Punctuation -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Punctuation">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PunctuationRule -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#PunctuationRule">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#GrammarRule"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#QuestionMark -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#QuestionMark">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Punctuation"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#SentenceCorrection -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#SentenceCorrection">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#SentenceStructure -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#SentenceStructure">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#SimpleSentence -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#SimpleSentence">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#SentenceStructure"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#SingularAgreement -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#SingularAgreement">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#SubbjectVerbAgreement"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Student -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Student">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#StudentEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#StudentEntity -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#StudentEntity">
+        <rdfs:comment>Represents student information, knowledge levels, assessment results and learning progress.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#SubbjectVerbAgreement -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#SubbjectVerbAgreement">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#TeachingLevel -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#TeachingLevel">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#PedagogicalEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#TeachingStrategy -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#TeachingStrategy">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#PedagogicalEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Tense -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Tense">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#TenseRule -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#TenseRule">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#GrammarRule"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#TextLesson -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#TextLesson">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#LearningResource"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Verb -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#Verb">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#PartOfSpeech"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#VideoLesson -->
+
+    <owl:Class rdf:about="https://example.org/english-grammar-tutor#VideoLesson">
+        <rdfs:subClassOf rdf:resource="https://example.org/english-grammar-tutor#LearningResource"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#AdjectiveTopic -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#AdjectiveTopic">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#AdvancedLevel -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#AdvancedLevel">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#KnowledgeLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#AdvancedPath -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#AdvancedPath">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#LearningPath"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#AdverbTopic -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#AdverbTopic">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#BeginnerLevel -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#BeginnerLevel">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#KnowledgeLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#BeginnerPath -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#BeginnerPath">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#LearningPath"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#CommaTopic -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#CommaTopic">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#CorrectFeedback -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#CorrectFeedback">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Feedback"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise001 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise001">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#VerbTopic"/>
+        <english-grammar-tutor:correctAnswer>sings</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Beginner</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX001</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>A verb describes an action or state. In this sentence, sings describes the action performed by the subject.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Identify the verb in this sentence: She sings beautifully</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise002 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise002">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#NounTopic"/>
+        <english-grammar-tutor:correctAnswer>dog</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Beginner</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX002</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>A noun names a person, place, thing or animal. Dog is the noun in this sentence.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Identify the noun in this sentence: The dog barked.</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise003 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise003">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#PastTenseTopic"/>
+        <english-grammar-tutor:correctAnswer>went</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Intermediate</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX003</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>Go is an irregular verb. Its simple past tense is went.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>What is the past tense of go?</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise004 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise004">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#PastTenseTopic"/>
+        <english-grammar-tutor:correctAnswer>passed</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Intermediate</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX004</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>The third conditional describes an unreal past situation. Would have must be followed by a past participle, such as passed.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Complete the sentence: If i had studied harder, i would have _______ the exam. (pass)</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise005 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise005">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#PastTenseTopic"/>
+        <english-grammar-tutor:correctAnswer>left</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Intermediate</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX005</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>The past perfect tense uses had followed by a past participle. Left is the past participle of leave.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Complete the sentence: By the time she arrived, the train had already ___ (leave).</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise006 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise006">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#AdjectiveTopic"/>
+        <english-grammar-tutor:correctAnswer>beautiful</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Beginner</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX006</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>An adjective describes a noun. Beautiful describes the dress.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Identify the adjective in this sentence: She wore a beautiful dress.</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise007 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise007">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#AdverbTopic"/>
+        <english-grammar-tutor:correctAnswer>slowly</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Beginner</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX007</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>An adverb describes how an action is performed. Slowly describes how he walked.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Identify the adverb in this sentence: He walked slowly.</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise008 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise008">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#PresentTenseTopic"/>
+        <english-grammar-tutor:correctAnswer>go</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Beginner</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX008</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>The simple present tense uses the base form of the verb with I, you, we and they.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Complete the sentence: I ___ to school every day. (go)</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise009 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise009">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#PresentTenseTopic"/>
+        <english-grammar-tutor:correctAnswer>is</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Intermediate</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX009</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>(is) Is the present tense form of the verb be used with a third-person singular subject.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Choose is or are: Neither of the two answers ___ correct.</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise010 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise010">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#FutureTenseTopic"/>
+        <english-grammar-tutor:correctAnswer>will be travelling</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Intermediate</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX010</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>The future continuous tense uses will be followed by a verb ending in -ing.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Complete the sentence using the future continuous tense: This time tomorrow, I ___ (travel) to London.</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise011 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise011">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#CommaTopic"/>
+        <english-grammar-tutor:correctAnswer>comma</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Intermediate</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX011</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>A comma separates elements within a sentence and improves clarity.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Which punctuation mark is missing after the introductory clause: Although it was raining we went outside.</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise012 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise012">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#PastTenseTopic"/>
+        <english-grammar-tutor:correctAnswer>finished</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Intermediate</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX012</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>Finished is the past tense and past participle of the regular verb finish.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Complete the sentence: She has already ___ her homework. (finish)</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise013 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise013">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#FutureTenseTopic"/>
+        <english-grammar-tutor:correctAnswer>will have completed</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Advanced</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX013</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>The future perfect tense uses will have followed by a past participle to describe an action completed before a future time.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Complete the sentence using the future perfect tense: By next June, she ___ (complete) her degree.</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise014 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise014">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#AdverbTopic"/>
+        <english-grammar-tutor:correctAnswer>did</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Advanced</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX014</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>When a sentence begins with Not until, subject-auxiliary inversion is required in the main clause. Did is used because the action occurred in the past.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Choose did or do: Not until midnight yesterday ___ the guests leave.</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Exercise015 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Exercise015">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Exercise"/>
+        <english-grammar-tutor:TestTopic rdf:resource="https://example.org/english-grammar-tutor#PastTenseTopic"/>
+        <english-grammar-tutor:correctAnswer>had been waiting</english-grammar-tutor:correctAnswer>
+        <english-grammar-tutor:difficultyLevel>Advanced</english-grammar-tutor:difficultyLevel>
+        <english-grammar-tutor:exerciseID>EX015</english-grammar-tutor:exerciseID>
+        <english-grammar-tutor:feedbackText>The past perfect continuous tense uses had been followed by a verb ending in -ing to describe an ongoing action before another past event.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:maximumScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</english-grammar-tutor:maximumScore>
+        <english-grammar-tutor:questionText>Complete the sentence using the past perfect continuous tense: When I arrived, they ___ (wait) for two hours.</english-grammar-tutor:questionText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#ExplanationStrategy -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#ExplanationStrategy">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#TeachingStrategy"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#FullStopTopic -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#FullStopTopic">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#FutureTenseTopic -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#FutureTenseTopic">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#GrammarLesson001 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#GrammarLesson001">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#LearningResource"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#GrammarLesson002 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#GrammarLesson002">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#LearningResource"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#IncorrectFeedback -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#IncorrectFeedback">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Feedback"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#IntermediateLevel -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#IntermediateLevel">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#KnowledgeLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#IntermediatePath -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#IntermediatePath">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#LearningPath"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#NounExample -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#NounExample">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarExample"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#NounRule -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#NounRule">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarRule"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#NounTopic -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#NounTopic">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+        <english-grammar-tutor:hasExample rdf:resource="https://example.org/english-grammar-tutor#NounExample"/>
+        <english-grammar-tutor:hasExercise rdf:resource="https://example.org/english-grammar-tutor#Exercise001"/>
+        <english-grammar-tutor:hasRule rdf:resource="https://example.org/english-grammar-tutor#NounRule"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PastTenseExample -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#PastTenseExample">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarExample"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PastTenseRule -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#PastTenseRule">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarRule"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PastTenseTopic -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#PastTenseTopic">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+        <english-grammar-tutor:hasExample rdf:resource="https://example.org/english-grammar-tutor#PastTenseExample"/>
+        <english-grammar-tutor:hasExercise rdf:resource="https://example.org/english-grammar-tutor#Exercise003"/>
+        <english-grammar-tutor:hasRule rdf:resource="https://example.org/english-grammar-tutor#PastTenseRule"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PracticeStrategy -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#PracticeStrategy">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#TeachingStrategy"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#PresentTenseTopic -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#PresentTenseTopic">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#QuestionMarkTopic -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#QuestionMarkTopic">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Results001 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Results001">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#AssessmentResults"/>
+        <english-grammar-tutor:completionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-03T20:00:00</english-grammar-tutor:completionDate>
+        <english-grammar-tutor:feedbackText>Excellent! You identified the noun correctly</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:isCorrect rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</english-grammar-tutor:isCorrect>
+        <english-grammar-tutor:score rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10.0</english-grammar-tutor:score>
+        <english-grammar-tutor:studentAnswer>dog</english-grammar-tutor:studentAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Results002 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Results002">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#AssessmentResults"/>
+        <english-grammar-tutor:completionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-03T20:05:00</english-grammar-tutor:completionDate>
+        <english-grammar-tutor:feedbackText>Incorrect. The past tense of go is went.</english-grammar-tutor:feedbackText>
+        <english-grammar-tutor:isCorrect rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</english-grammar-tutor:isCorrect>
+        <english-grammar-tutor:score rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</english-grammar-tutor:score>
+        <english-grammar-tutor:studentAnswer>goed</english-grammar-tutor:studentAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#RevisionStrategy -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#RevisionStrategy">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#TeachingStrategy"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Student001 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Student001">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <english-grammar-tutor:hasAssessmentResults rdf:resource="https://example.org/english-grammar-tutor#Results001"/>
+        <english-grammar-tutor:hasStrength rdf:resource="https://example.org/english-grammar-tutor#NounTopic"/>
+        <english-grammar-tutor:hasknowledgeLevel rdf:resource="https://example.org/english-grammar-tutor#BeginnerLevel"/>
+        <english-grammar-tutor:age rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">26</english-grammar-tutor:age>
+        <english-grammar-tutor:email>bridgeto@gmail.com</english-grammar-tutor:email>
+        <english-grammar-tutor:proficiencyLevel>Beginner</english-grammar-tutor:proficiencyLevel>
+        <english-grammar-tutor:progress rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</english-grammar-tutor:progress>
+        <english-grammar-tutor:studentID>ST001</english-grammar-tutor:studentID>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#Student002 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#Student002">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#Student"/>
+        <english-grammar-tutor:hasAssessmentResults rdf:resource="https://example.org/english-grammar-tutor#Results002"/>
+        <english-grammar-tutor:hasknowledgeLevel rdf:resource="https://example.org/english-grammar-tutor#IntermediateLevel"/>
+        <english-grammar-tutor:strugglesWith rdf:resource="https://example.org/english-grammar-tutor#PastTenseTopic"/>
+        <english-grammar-tutor:age rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">20</english-grammar-tutor:age>
+        <english-grammar-tutor:email>erica@gmail.com</english-grammar-tutor:email>
+        <english-grammar-tutor:proficiencyLevel>Intermediate</english-grammar-tutor:proficiencyLevel>
+        <english-grammar-tutor:progress rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50.0</english-grammar-tutor:progress>
+        <english-grammar-tutor:studentID>ST002</english-grammar-tutor:studentID>
+        <english-grammar-tutor:studentName>Erica</english-grammar-tutor:studentName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#VerbExample -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#VerbExample">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarExample"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#VerbRule -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#VerbRule">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarRule"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/english-grammar-tutor#VerbTopic -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/english-grammar-tutor#VerbTopic">
+        <rdf:type rdf:resource="https://example.org/english-grammar-tutor#GrammarTopic"/>
+        <english-grammar-tutor:hasExample rdf:resource="https://example.org/english-grammar-tutor#VerbExample"/>
+        <english-grammar-tutor:hasExercise rdf:resource="https://example.org/english-grammar-tutor#Exercise002"/>
+        <english-grammar-tutor:hasRule rdf:resource="https://example.org/english-grammar-tutor#VerbRule"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Thing">
+        <rdfs:comment xml:lang="en-gb">English Grammar Tutor</rdfs:comment>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
